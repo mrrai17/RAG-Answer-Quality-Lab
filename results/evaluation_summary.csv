@@ -1,0 +1,6 @@
+Metric,Value
+Total Questions,10
+Retrieval Hit Rate (%),100.0
+Average Answer Reference F1,0.4842
+Average Context Token Support,1.0
+Average Key-Fact Coverage (%),72.5

@@ -1,0 +1,12 @@
+
+Neural Networks
+
+Neural Networks are computing systems inspired by the structure of the human brain.
+
+They consist of interconnected units called neurons, organized into layers. These layers include an input layer, one or more hidden layers, and an output layer.
+
+Each connection has a weight that determines the importance of the input. During training, the network adjusts these weights to reduce prediction errors.
+
+A common training technique is backpropagation, which calculates gradients to update the weights using an optimization algorithm such as Gradient Descent.
+
+Neural Networks are used in image recognition, speech processing, prediction, and natural language processing.

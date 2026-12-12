@@ -1,0 +1,104 @@
+
+[
+  {
+    "question": "What is Machine Learning?",
+    "expected_answer": "Machine Learning enables computers to learn patterns from data and make predictions.",
+    "expected_source": "02_machine_learning.txt",
+    "key_facts": [
+      "computers learn patterns from data",
+      "make predictions or decisions"
+    ]
+  },
+  {
+    "question": "What are the three main types of Machine Learning?",
+    "expected_answer": "Supervised learning, unsupervised learning, and reinforcement learning.",
+    "expected_source": "02_machine_learning.txt",
+    "key_facts": [
+      "supervised learning",
+      "unsupervised learning",
+      "reinforcement learning"
+    ]
+  },
+  {
+    "question": "What is supervised learning?",
+    "expected_answer": "Supervised learning trains a model using labeled data.",
+    "expected_source": "03_supervised_learning.txt",
+    "key_facts": [
+      "model trained using labeled data",
+      "input features",
+      "known output labels"
+    ]
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "expected_answer": "Unsupervised learning discovers patterns in unlabeled data.",
+    "expected_source": "04_unsupervised_learning.txt",
+    "key_facts": [
+      "unlabeled data",
+      "discovers hidden patterns",
+      "no predefined output labels"
+    ]
+  },
+  {
+    "question": "What is Deep Learning?",
+    "expected_answer": "Deep Learning uses neural networks with multiple layers.",
+    "expected_source": "05_deep_learning.txt",
+    "key_facts": [
+      "subfield of Machine Learning",
+      "artificial neural networks",
+      "multiple layers",
+      "learn complex patterns"
+    ]
+  },
+  {
+    "question": "What is Natural Language Processing?",
+    "expected_answer": "NLP enables computers to understand and generate human language.",
+    "expected_source": "07_natural_language_processing.txt",
+    "key_facts": [
+      "computers understand human language",
+      "interpret language",
+      "generate human language"
+    ]
+  },
+  {
+    "question": "What is Computer Vision?",
+    "expected_answer": "Computer Vision enables computers to interpret images and videos.",
+    "expected_source": "08_computer_vision.txt",
+    "key_facts": [
+      "field of Artificial Intelligence",
+      "interpret visual information",
+      "images and videos"
+    ]
+  },
+  {
+    "question": "What is overfitting?",
+    "expected_answer": "Overfitting occurs when a model learns training data too closely and performs poorly on unseen data.",
+    "expected_source": "11_overfitting_and_underfitting.txt",
+    "key_facts": [
+      "learns training data too closely",
+      "learns noise and unnecessary details",
+      "performs poorly on unseen data"
+    ]
+  },
+  {
+    "question": "What is feature engineering?",
+    "expected_answer": "Feature engineering involves selecting, creating, and transforming input features.",
+    "expected_source": "12_feature_engineering.txt",
+    "key_facts": [
+      "selecting features",
+      "creating features",
+      "transforming input features"
+    ]
+  },
+  {
+    "question": "What is a Vector Database?",
+    "expected_answer": "A Vector Database stores and searches numerical embeddings using similarity measures.",
+    "expected_source": "19_vector_database.txt",
+    "key_facts": [
+      "stores numerical vectors",
+      "embeddings",
+      "similarity measures",
+      "searches vectors"
+    ]
+  }
+]

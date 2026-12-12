@@ -1,0 +1,12 @@
+
+Feature Engineering
+
+Feature Engineering is the process of selecting, creating, and transforming input variables (features) to improve the performance of a Machine Learning model.
+
+Good features help a model identify useful patterns in data and make better predictions.
+
+Common feature engineering techniques include handling missing values, encoding categorical variables, feature scaling, feature selection, and creating new features from existing data.
+
+Normalization and standardization are commonly used to bring numerical features to comparable scales.
+
+Feature engineering is an important step in the Machine Learning pipeline because the quality of input features can significantly affect model performance.

@@ -1,0 +1,12 @@
+
+Deep Learning
+
+Deep Learning is a subfield of Machine Learning that uses artificial neural networks with multiple layers to learn complex patterns from large amounts of data.
+
+Deep Learning models are inspired by the structure and functioning of the human brain.
+
+Common types of neural networks include Artificial Neural Networks (ANN), Convolutional Neural Networks (CNN), and Recurrent Neural Networks (RNN).
+
+CNNs are commonly used for image recognition and computer vision tasks. RNNs are useful for sequential data, such as text and time series.
+
+Deep Learning is widely used in image classification, speech recognition, natural language processing, and autonomous systems.

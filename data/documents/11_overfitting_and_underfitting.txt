@@ -1,0 +1,12 @@
+
+Overfitting and Underfitting
+
+Overfitting occurs when a Machine Learning model learns the training data too closely, including noise and unnecessary details. As a result, it performs well on training data but poorly on new, unseen data.
+
+Underfitting occurs when a model is too simple to learn the important patterns in the training data. It performs poorly on both training and testing data.
+
+Overfitting can be reduced using regularization, cross-validation, data augmentation, and simpler models.
+
+Underfitting can be reduced by increasing model complexity, adding useful features, or training the model for a suitable number of iterations.
+
+The goal is to build a model that generalizes well to unseen data.

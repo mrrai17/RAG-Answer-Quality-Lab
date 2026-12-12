@@ -1,0 +1,12 @@
+
+Natural Language Models
+
+Natural Language Models are computational models designed to process and understand human language.
+
+Traditional language models predict the probability of a sequence of words based on previously observed words.
+
+Modern language models use neural networks and large datasets to understand language patterns and generate text.
+
+Transformer architecture is widely used in modern Natural Language Processing. It uses an attention mechanism to identify relationships between words in a sequence.
+
+Natural Language Models are used in text generation, translation, summarization, chatbots, and question-answering systems.

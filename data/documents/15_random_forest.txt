@@ -1,0 +1,12 @@
+
+Random Forest
+
+Random Forest is a supervised Machine Learning algorithm that uses multiple Decision Trees to make predictions.
+
+It is an ensemble learning method because it combines the predictions of several individual models to improve overall performance.
+
+For classification, Random Forest generally uses majority voting. For regression, it typically calculates the average of predictions from individual trees.
+
+Random Forest reduces overfitting compared with a single Decision Tree and can handle complex datasets.
+
+It is commonly used for classification, regression, feature importance analysis, and predictive modeling.

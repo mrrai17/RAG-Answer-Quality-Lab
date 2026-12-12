@@ -1,0 +1,12 @@
+
+Text Embeddings
+
+Text Embeddings are numerical representations of words, sentences, or documents in a multidimensional vector space.
+
+They convert textual information into numerical vectors that computers can process and compare.
+
+Semantically similar texts generally have embeddings that are closer to each other in vector space.
+
+Embedding models are used in semantic search, document retrieval, recommendation systems, and Retrieval-Augmented Generation (RAG).
+
+Sentence Transformers is a popular Python library for generating sentence and document embeddings.

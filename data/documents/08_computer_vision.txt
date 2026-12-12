@@ -1,0 +1,12 @@
+
+Computer Vision
+
+Computer Vision is a field of Artificial Intelligence that enables computers to interpret and understand visual information from images and videos.
+
+It allows machines to identify objects, recognize faces, detect movements, and analyze visual patterns.
+
+Common Computer Vision tasks include image classification, object detection, image segmentation, and facial recognition.
+
+Convolutional Neural Networks (CNNs) are widely used in Computer Vision because they can learn visual features from images.
+
+Computer Vision is used in medical imaging, self-driving cars, surveillance systems, facial recognition, and industrial quality inspection.

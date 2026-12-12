@@ -1,0 +1,14 @@
+
+Training and Testing Data
+
+In Machine Learning, datasets are commonly divided into training data and testing data.
+
+Training data is used to teach a model and help it learn patterns from examples.
+
+Testing data is used to evaluate how well the trained model performs on previously unseen examples.
+
+A common approach is to split a dataset into 80% training data and 20% testing data, although the ratio can vary depending on the problem.
+
+The model should not learn directly from the testing data because this can lead to data leakage and unreliable evaluation results.
+
+A separate validation dataset can also be used to tune model parameters and select the best model.

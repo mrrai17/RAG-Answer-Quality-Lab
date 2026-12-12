@@ -1,0 +1,10 @@
+
+Python Basics
+
+Python is a high-level, interpreted programming language known for its simple syntax and readability.
+
+Python supports different programming concepts, including variables, data types, conditional statements, loops, functions, and object-oriented programming.
+
+Common Python data types include integers, floats, strings, booleans, lists, tuples, sets, and dictionaries.
+
+Python is widely used in web development, automation, data analysis, artificial intelligence, and machine learning.

@@ -1,0 +1,12 @@
+
+Data Preprocessing
+
+Data Preprocessing is the process of preparing raw data before using it to train a Machine Learning model.
+
+Real-world datasets often contain missing values, duplicate records, inconsistent formats, and noisy data.
+
+Common preprocessing steps include handling missing values, removing duplicates, correcting data types, encoding categorical variables, and scaling numerical features.
+
+Data cleaning improves data quality and helps reduce errors during model training.
+
+Data preprocessing is an essential step because the quality of the input data directly affects the reliability of Machine Learning results.

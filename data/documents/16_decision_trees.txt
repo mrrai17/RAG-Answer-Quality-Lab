@@ -1,0 +1,12 @@
+
+Decision Trees
+
+A Decision Tree is a supervised Machine Learning algorithm used for classification and regression tasks.
+
+It makes predictions by splitting data into smaller groups based on feature values.
+
+A Decision Tree consists of a root node, decision nodes, branches, and leaf nodes. The root node represents the starting point, while leaf nodes represent the final predictions.
+
+Decision Trees are easy to understand and visualize because their decisions follow a tree-like structure.
+
+However, a Decision Tree can overfit training data if it grows too deep. Pruning and limiting tree depth are common ways to reduce overfitting.

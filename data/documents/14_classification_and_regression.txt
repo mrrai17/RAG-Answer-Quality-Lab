@@ -1,0 +1,14 @@
+
+Classification and Regression
+
+Classification and Regression are two main types of supervised Machine Learning tasks.
+
+Classification predicts discrete categories or class labels. Examples include identifying spam emails, detecting fraudulent transactions, and classifying images.
+
+Regression predicts continuous numerical values. Examples include predicting house prices, temperature, and sales revenue.
+
+Common classification algorithms include Logistic Regression, Decision Trees, Random Forest, and Support Vector Machines.
+
+Common regression algorithms include Linear Regression, Decision Tree Regression, and Random Forest Regression.
+
+The choice between classification and regression depends on the type of output that needs to be predicted.

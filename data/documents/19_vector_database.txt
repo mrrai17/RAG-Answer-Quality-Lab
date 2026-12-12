@@ -1,0 +1,12 @@
+
+Vector Database
+
+A Vector Database is a database designed to store, manage, and search high-dimensional numerical vectors called embeddings.
+
+Unlike traditional databases that primarily search using exact values, vector databases support similarity searches based on the distance between vectors.
+
+They are useful for finding documents, images, or other data that are semantically similar to a given query.
+
+Common similarity measures include cosine similarity, Euclidean distance, and dot product.
+
+Vector databases are important in semantic search, recommendation systems, and Retrieval-Augmented Generation (RAG) applications.

@@ -1,0 +1,12 @@
+
+Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines and systems capable of performing tasks that typically require human intelligence.
+
+These tasks include learning, reasoning, problem-solving, understanding language, and recognizing images.
+
+AI includes several subfields, such as Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision.
+
+AI systems are used in virtual assistants, recommendation systems, fraud detection, healthcare, robotics, and autonomous vehicles.
+
+The main goal of AI is to develop systems that can perform intelligent tasks efficiently and support human decision-making.

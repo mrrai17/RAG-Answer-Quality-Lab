@@ -1,0 +1,12 @@
+
+Natural Language Processing
+
+Natural Language Processing (NLP) is a subfield of Artificial Intelligence that enables computers to understand, interpret, and generate human language.
+
+NLP works with both text and speech data. It helps machines process human communication and extract meaningful information.
+
+Common NLP tasks include text classification, sentiment analysis, language translation, text summarization, named entity recognition, and question answering.
+
+Important NLP techniques include tokenization, stemming, lemmatization, and stop-word removal.
+
+NLP is used in chatbots, virtual assistants, search engines, spam detection, and language translation applications.
