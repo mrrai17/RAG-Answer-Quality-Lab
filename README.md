@@ -1,6 +1,6 @@
 # RAG Answer Quality Lab
 
-A local **Retrieval-Augmented Generation (RAG)** application built with Python that retrieves relevant information from documents, generates answers using a language model, and evaluates retrieval performance and answer quality.
+A local **Retrieval-Augmented Generation (RAG)** application built with Python that retrieves relevant information from documents, generates answers using a language model, and evaluates answer quality.
 
 The project focuses not only on generating answers but also on measuring their quality and identifying areas for improvement.
 
@@ -8,16 +8,19 @@ The project focuses not only on generating answers but also on measuring their q
 
 RAG Answer Quality Lab allows users to ask questions about Python, Artificial Intelligence, and Machine Learning using a collection of knowledge documents.
 
-It combines semantic search with language-model-based answer generation. An evaluation framework measures retrieval performance, answer quality, context support, and key-fact coverage.
+It combines semantic search with language-model-based answer generation and an evaluation framework to measure retrieval performance and answer quality.
+
+## Application Screenshot
+
+![RAG Application Screenshot](images/Screenshot%202026-12-12%20192352.png)
 
 ## Key Features
 
-- **Document Processing:** Loads and processes TXT and PDF documents.
+- **Document Processing:** Loads and processes knowledge documents.
 - **Text Chunking:** Splits documents into overlapping text chunks.
 - **Text Embeddings:** Generates embeddings using Sentence Transformers.
 - **Vector Search:** Stores and retrieves embeddings using FAISS.
 - **Answer Generation:** Uses FLAN-T5-small to generate answers.
-- **Extractive Fallback:** Provides an extractive fallback for incomplete answers.
 - **Interactive Interface:** Provides a question-answering interface using Streamlit.
 - **Quality Evaluation:** Evaluates retrieval performance and generated answers.
 - **CSV Reports:** Exports detailed evaluation results and summary metrics.
@@ -32,7 +35,6 @@ It combines semantic search with language-model-based answer generation. An eval
 | FAISS | Vector similarity search |
 | FLAN-T5-small | Answer generation |
 | Streamlit | User interface |
-| PyPDF | PDF document loading |
 | Pandas | Data handling |
 | CSV | Evaluation result storage |
 
@@ -76,6 +78,9 @@ RAG-Answer-Quality-Lab/
 ├── reports/
 │   └── failure_analysis.md
 │
+├── images/
+│   └── Screenshot 2026-12-12 192352.png
+│
 ├── app.py
 ├── requirements.txt
 └── README.md
@@ -110,7 +115,7 @@ For Windows PowerShell:
 pip install -r requirements.txt
 ```
 
-An internet connection is required initially to download the required public AI models.
+An internet connection may be required initially to download the required AI models.
 
 ## Run the Application
 
@@ -122,7 +127,7 @@ streamlit run app.py
 
 Open the local URL displayed in your terminal.
 
-Enter a question and click **Generate Answer** to receive an answer along with its retrieved source documents.
+Enter a question to retrieve relevant information and generate an answer.
 
 ## Run the Evaluation
 
@@ -159,9 +164,9 @@ Latest evaluation results on the current test dataset:
 
 The project generates the following files:
 
-- `results/evaluation_results.csv` – Detailed question-wise results, generated answers, retrieved sources, and matched or missing key facts.
+- `results/evaluation_results.csv` – Detailed question-wise evaluation results.
 - `results/evaluation_summary.csv` – Overall evaluation metrics.
-- `reports/failure_analysis.md` – Analysis of incomplete answers, missing technical details, evaluation limitations, and potential improvements.
+- `reports/failure_analysis.md` – Analysis of incomplete answers, missing technical details, and evaluation limitations.
 
 ## Current Limitations
 
@@ -189,7 +194,8 @@ The project emphasizes the importance of evaluating generated answers rather tha
 
 ---
 
-**Project Type:** AI / Machine Learning / Natural Language Processing  
+**Project Type:** AI / Machine Learning / Natural Language Processing
+
 **Developed as an AI/ML learning project.**
 
-**Repository:** https://github.com/mrrai17/RAG-Answer-Quality-Lab
+**GitHub Repository:** [RAG-Answer-Quality-Lab](https://github.com/mrrai17/RAG-Answer-Quality-Lab)
