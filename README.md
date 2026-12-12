@@ -1,41 +1,52 @@
 # RAG Answer Quality Lab
 
-A local Retrieval-Augmented Generation (RAG) application that answers questions from a collection of documents and evaluates retrieval performance and answer quality.
+A local **Retrieval-Augmented Generation (RAG)** application built with Python that retrieves relevant information from documents, generates answers using a language model, and evaluates retrieval performance and answer quality.
+
+The project focuses not only on generating answers but also on measuring their quality and identifying areas for improvement.
 
 ## Project Overview
 
-RAG Answer Quality Lab allows users to ask questions about Python, Artificial Intelligence, and Machine Learning.
+RAG Answer Quality Lab allows users to ask questions about Python, Artificial Intelligence, and Machine Learning using a collection of knowledge documents.
 
-The application retrieves relevant document chunks using semantic search and generates answers using a locally running language model.
+It combines semantic search with language-model-based answer generation. An evaluation framework measures retrieval performance, answer quality, context support, and key-fact coverage.
 
-It also includes an evaluation framework to measure retrieval performance and answer quality.
+## Key Features
 
-## Features
-
-- Load and process TXT and PDF documents.
-- Split documents into overlapping text chunks.
-- Generate text embeddings using Sentence Transformers.
-- Store and search embeddings using FAISS.
-- Retrieve relevant source documents.
-- Generate answers using FLAN-T5-small.
-- Use an extractive fallback for incomplete answers.
-- Interactive question-answering interface using Streamlit.
-- Evaluate retrieval and generated answers.
-- Export detailed evaluation results to CSV files.
-- Identify missing key facts in generated answers.
+- **Document Processing:** Loads and processes TXT and PDF documents.
+- **Text Chunking:** Splits documents into overlapping text chunks.
+- **Text Embeddings:** Generates embeddings using Sentence Transformers.
+- **Vector Search:** Stores and retrieves embeddings using FAISS.
+- **Answer Generation:** Uses FLAN-T5-small to generate answers.
+- **Extractive Fallback:** Provides an extractive fallback for incomplete answers.
+- **Interactive Interface:** Provides a question-answering interface using Streamlit.
+- **Quality Evaluation:** Evaluates retrieval performance and generated answers.
+- **CSV Reports:** Exports detailed evaluation results and summary metrics.
+- **Failure Analysis:** Identifies missing key facts and limitations in generated answers.
 
 ## Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | Python | Application development |
-| Sentence Transformers | Text embeddings |
+| Sentence Transformers | Text embedding generation |
 | FAISS | Vector similarity search |
 | FLAN-T5-small | Answer generation |
 | Streamlit | User interface |
 | PyPDF | PDF document loading |
 | Pandas | Data handling |
 | CSV | Evaluation result storage |
+
+## System Workflow
+
+1. Load documents from the data directory.
+2. Split documents into overlapping text chunks.
+3. Generate embeddings for the text chunks.
+4. Store embeddings in the FAISS vector database.
+5. Convert the user's question into an embedding.
+6. Retrieve relevant document chunks using semantic search.
+7. Generate an answer using FLAN-T5-small.
+8. Evaluate retrieval and answer quality.
+9. Export evaluation results into CSV files.
 
 ## Project Structure
 
@@ -67,8 +78,7 @@ RAG-Answer-Quality-Lab/
 │
 ├── app.py
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ## Installation and Setup
@@ -86,9 +96,9 @@ cd RAG-Answer-Quality-Lab
 python -m venv venv
 ```
 
-### 3. Activate the Virtual Environment
+### 3. Activate the Environment
 
-Windows PowerShell:
+For Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
@@ -100,7 +110,7 @@ Windows PowerShell:
 pip install -r requirements.txt
 ```
 
-The first execution downloads the required public AI models. An internet connection is needed for the initial model download.
+An internet connection is required initially to download the required public AI models.
 
 ## Run the Application
 
@@ -112,17 +122,17 @@ streamlit run app.py
 
 Open the local URL displayed in your terminal.
 
-Enter a question and click **Generate Answer** to receive an answer with its retrieved source documents.
+Enter a question and click **Generate Answer** to receive an answer along with its retrieved source documents.
 
 ## Run the Evaluation
 
-Execute:
+Execute the evaluation script:
 
 ```bash
 python -m evaluation.evaluate_rag
 ```
 
-The evaluation script measures:
+The evaluation framework measures:
 
 - **Retrieval Hit Rate:** Checks whether the expected source document appears among the top three retrieved documents.
 - **Answer Reference F1:** Measures token overlap between generated and expected answers.
@@ -143,24 +153,15 @@ Latest evaluation results on the current test dataset:
 | Average Context Token Support | 1.0000 |
 | Average Key-Fact Coverage | 72.50% |
 
-**Note:** These results are preliminary and based on only ten manually prepared questions. They should not be interpreted as proof of general RAG performance or factual faithfulness.
+**Note:** These are preliminary results based on ten manually prepared questions. They do not establish general RAG performance or factual faithfulness. The evaluation metrics use lexical matching and have limitations when answers use different wording.
 
-The evaluation metrics use lexical matching and have limitations when answers use different wording.
+## Evaluation Reports
 
-## Evaluation Output Files
-
-The evaluation script generates:
+The project generates the following files:
 
 - `results/evaluation_results.csv` – Detailed question-wise results, generated answers, retrieved sources, and matched or missing key facts.
 - `results/evaluation_summary.csv` – Overall evaluation metrics.
-
-## Failure Analysis
-
-The failure analysis report is available at:
-
-`reports/failure_analysis.md`
-
-It describes incomplete answers, missing technical details, evaluation limitations, and potential improvements.
+- `reports/failure_analysis.md` – Analysis of incomplete answers, missing technical details, evaluation limitations, and potential improvements.
 
 ## Current Limitations
 
@@ -182,10 +183,13 @@ It describes incomplete answers, missing technical details, evaluation limitatio
 
 ## Conclusion
 
-RAG Answer Quality Lab demonstrates a local RAG pipeline that combines document retrieval, language-model-based answer generation, an interactive interface, and an evaluation framework.
+RAG Answer Quality Lab demonstrates an end-to-end local RAG pipeline combining document processing, semantic retrieval, language-model-based answer generation, an interactive interface, and an evaluation framework.
 
-The project focuses not only on generating answers but also on identifying retrieval and answer-quality limitations.
+The project emphasizes the importance of evaluating generated answers rather than focusing only on answer generation.
 
 ---
 
+**Project Type:** AI / Machine Learning / Natural Language Processing  
 **Developed as an AI/ML learning project.**
+
+**Repository:** https://github.com/mrrai17/RAG-Answer-Quality-Lab
